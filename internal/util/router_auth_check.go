@@ -5,8 +5,8 @@ import (
 
 	"github.com/gin-gonic/gin"
 
-	nrf_context "github.com/free5gc/nrf/internal/context"
-	"github.com/free5gc/nrf/internal/logger"
+	nrf_context "github.com/f0lkert/nrf/internal/context"
+	"github.com/f0lkert/nrf/internal/logger"
 	"github.com/free5gc/openapi/models"
 )
 

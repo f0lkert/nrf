@@ -1,4 +1,4 @@
-module github.com/free5gc/nrf
+module github.com/f0lkert/nrf
 
 go 1.25.5
 

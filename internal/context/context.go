@@ -11,8 +11,8 @@ import (
 
 	"github.com/pkg/errors"
 
-	"github.com/free5gc/nrf/internal/logger"
-	"github.com/free5gc/nrf/pkg/factory"
+	"github.com/f0lkert/nrf/internal/logger"
+	"github.com/f0lkert/nrf/pkg/factory"
 	"github.com/free5gc/openapi/models"
 	"github.com/free5gc/openapi/oauth"
 )

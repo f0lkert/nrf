@@ -15,7 +15,7 @@ import (
 	"github.com/asaskevich/govalidator"
 	"github.com/google/uuid"
 
-	"github.com/free5gc/nrf/internal/logger"
+	"github.com/f0lkert/nrf/internal/logger"
 	"github.com/free5gc/openapi/models"
 )
 

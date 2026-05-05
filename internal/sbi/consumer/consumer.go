@@ -1,7 +1,7 @@
 package consumer
 
 import (
-	"github.com/free5gc/nrf/pkg/app"
+	"github.com/f0lkert/nrf/pkg/app"
 	"github.com/free5gc/openapi/nrf/NFManagement"
 )
 

@@ -16,9 +16,9 @@ import (
 
 	"github.com/gin-gonic/gin"
 
-	"github.com/free5gc/nrf/internal/logger"
-	"github.com/free5gc/nrf/internal/util"
-	"github.com/free5gc/nrf/pkg/factory"
+	"github.com/f0lkert/nrf/internal/logger"
+	"github.com/f0lkert/nrf/internal/util"
+	"github.com/f0lkert/nrf/pkg/factory"
 	"github.com/free5gc/openapi/models"
 )
 

@@ -6,7 +6,7 @@ import (
 	"net/http"
 	"sync"
 
-	"github.com/free5gc/nrf/internal/logger"
+	"github.com/f0lkert/nrf/internal/logger"
 	"github.com/free5gc/openapi/models"
 	"github.com/free5gc/openapi/nrf/NFManagement"
 	sbi_metrics "github.com/free5gc/util/metrics/sbi"

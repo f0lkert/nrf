@@ -11,8 +11,8 @@ import (
 	"github.com/mitchellh/mapstructure"
 	"go.mongodb.org/mongo-driver/bson"
 
-	"github.com/free5gc/nrf/internal/logger"
-	"github.com/free5gc/nrf/pkg/factory"
+	"github.com/f0lkert/nrf/internal/logger"
+	"github.com/f0lkert/nrf/pkg/factory"
 	"github.com/free5gc/openapi"
 	"github.com/free5gc/openapi/models"
 	"github.com/free5gc/util/mongoapi"

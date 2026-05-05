@@ -13,9 +13,9 @@ import (
 	"github.com/gin-gonic/gin"
 	"go.mongodb.org/mongo-driver/bson"
 
-	nrf_context "github.com/free5gc/nrf/internal/context"
-	"github.com/free5gc/nrf/internal/logger"
-	"github.com/free5gc/nrf/internal/util"
+	nrf_context "github.com/f0lkert/nrf/internal/context"
+	"github.com/f0lkert/nrf/internal/logger"
+	"github.com/f0lkert/nrf/internal/util"
 	"github.com/free5gc/openapi/models"
 	timedecode "github.com/free5gc/util/mapstruct"
 	"github.com/free5gc/util/mongoapi"
