@@ -15,7 +15,7 @@ import (
 	"github.com/f0lkert/nrf/internal/util"
 	"github.com/f0lkert/nrf/pkg/factory"
 	"github.com/free5gc/openapi/models"
-	"github.com/free5gc/openapi/oauth"
+	"github.com/f0lkert/free5gc-fixup/oauth"
 	"github.com/free5gc/util/mapstruct"
 	"github.com/free5gc/util/metrics/sbi"
 	"github.com/free5gc/util/mongoapi"
